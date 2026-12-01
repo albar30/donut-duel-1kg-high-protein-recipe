@@ -12,8 +12,8 @@ Entry for the [Donut Duel: The 1 kg High-Protein Recipe](https://make.fun/bounty
 
 ## Recipe at a glance
 
-- **Dough (1837 g):** 1000 g high-protein flour, 12 g instant yeast (1.2%), 120 g sugar, 110 g eggs, 480 g cold milk, 100 g soft butter, 15 g salt (1.5%).
-- **Method:** knead 8 min, add butter, knead 7 min more; first proof 60-75 min at 26-28 C; shape 65 g rings, second proof 45-55 min at 28-30 C; fry at 170-175 C, 90 sec per side.
+- **Dough (1837 g):** 1000 g high-protein flour, 12 g instant yeast (1.2%), 120 g sugar, 110 g eggs, 480 g cold milk, 100 g soft butter, 15 g salt (1.5%). Hydration about 52% — firm enough to shape cleanly, soft after proofing.
+- **Method:** mix to a shaggy dough, rest 10 min so the strong flour hydrates; knead 8 min, add butter in 3 parts, knead 7 min more until windowpane-smooth; first proof 60-75 min at 26-28 C; shape 65 g rings, second proof 45-55 min at 28-30 C; fry at 170-175 C, 90 sec per side.
 - **Toppings:** vanilla glaze and chocolate-espresso dip.
 - **Tips:** not greasy, full rise, stay soft.
 
